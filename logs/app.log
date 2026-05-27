@@ -1,0 +1,330 @@
+2026-05-27 09:40:45
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - Starting Session10Ex04Application using Java 17.0.16 with PID 4912 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex04\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex04)
+2026-05-27 09:40:45
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - The following 1 profile is active: "prod"
+2026-05-27 09:40:45
+                    INFO 
+                    o.s.d.r.c.RepositoryConfigurationDelegate
+                    - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27 09:40:45
+                    INFO 
+                    o.s.d.r.c.RepositoryConfigurationDelegate
+                    - Finished Spring Data repository scanning in 27 ms. Found 2 JPA repository interfaces.
+2026-05-27 09:40:45
+                    INFO 
+                    o.s.boot.tomcat.TomcatWebServer
+                    - Tomcat initialized with port 8080 (http)
+2026-05-27 09:40:45
+                    INFO 
+                    o.a.coyote.http11.Http11NioProtocol
+                    - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-27 09:40:45
+                    INFO 
+                    o.a.catalina.core.StandardService
+                    - Starting service [Tomcat]
+2026-05-27 09:40:45
+                    INFO 
+                    o.a.catalina.core.StandardEngine
+                    - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27 09:40:45
+                    INFO 
+                    o.s.b.w.c.s.WebApplicationContextInitializer
+                    - Root WebApplicationContext: initialization completed in 665 ms
+2026-05-27 09:40:45
+                    INFO 
+                    org.hibernate.orm.jpa
+                    - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27 09:40:45
+                    INFO 
+                    o.s.o.j.p.SpringPersistenceUnitInfo
+                    - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27 09:40:45
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-2 - Starting...
+2026-05-27 09:40:45
+                    INFO 
+                    com.zaxxer.hikari.pool.HikariPool
+                    - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a87e707
+2026-05-27 09:40:45
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-2 - Start completed.
+2026-05-27 09:40:45
+                    WARN 
+                    org.hibernate.orm.deprecation
+                    - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27 09:40:45
+                    INFO 
+                    o.hibernate.orm.connections.pooling
+                    - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_session10?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_session10/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27 09:40:45
+                    INFO 
+                    org.hibernate.orm.core
+                    - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27 09:40:46
+                    INFO 
+                    o.s.o.j.LocalContainerEntityManagerFactoryBean
+                    - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27 09:40:46
+                    WARN 
+                    o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration
+                    - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27 09:40:46
+                    INFO 
+                    o.a.coyote.http11.Http11NioProtocol
+                    - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-27 09:40:46
+                    INFO 
+                    o.s.boot.tomcat.TomcatWebServer
+                    - Tomcat started on port 8080 (http) with context path '/'
+2026-05-27 09:40:46
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - Started Session10Ex04Application in 1.466 seconds (process running for 97.117)
+2026-05-27 09:40:46
+                    INFO 
+                    o.s.b.d.a.ConditionEvaluationDeltaLoggingListener
+                    - Condition evaluation unchanged
+2026-05-27 09:41:04
+                    INFO 
+                    o.s.boot.tomcat.GracefulShutdown
+                    - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 09:41:04
+                    INFO 
+                    o.s.boot.tomcat.GracefulShutdown
+                    - Graceful shutdown complete
+2026-05-27 09:41:04
+                    INFO 
+                    o.s.o.j.LocalContainerEntityManagerFactoryBean
+                    - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27 09:41:04
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-2 - Shutdown initiated...
+2026-05-27 09:41:04
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-2 - Shutdown completed.
+2026-05-27 09:41:06
+                    INFO 
+                    o.h.validator.internal.util.Version
+                    - HV000001: Hibernate Validator 9.0.1.Final
+2026-05-27 09:41:06
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - Starting Session10Ex04Application using Java 17.0.16 with PID 5020 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex04\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex04)
+2026-05-27 09:41:06
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - The following 1 profile is active: "prod"
+2026-05-27 09:41:06
+                    INFO 
+                    o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor
+                    - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-27 09:41:06
+                    INFO 
+                    o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor
+                    - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-27 09:41:07
+                    INFO 
+                    o.s.d.r.c.RepositoryConfigurationDelegate
+                    - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-27 09:41:07
+                    INFO 
+                    o.s.d.r.c.RepositoryConfigurationDelegate
+                    - Finished Spring Data repository scanning in 29 ms. Found 2 JPA repository interfaces.
+2026-05-27 09:41:07
+                    INFO 
+                    o.s.boot.tomcat.TomcatWebServer
+                    - Tomcat initialized with port 8080 (http)
+2026-05-27 09:41:07
+                    INFO 
+                    o.a.coyote.http11.Http11NioProtocol
+                    - Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-27 09:41:07
+                    INFO 
+                    o.a.catalina.core.StandardService
+                    - Starting service [Tomcat]
+2026-05-27 09:41:07
+                    INFO 
+                    o.a.catalina.core.StandardEngine
+                    - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27 09:41:07
+                    INFO 
+                    o.s.b.w.c.s.WebApplicationContextInitializer
+                    - Root WebApplicationContext: initialization completed in 968 ms
+2026-05-27 09:41:07
+                    INFO 
+                    org.hibernate.orm.jpa
+                    - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-27 09:41:07
+                    INFO 
+                    org.hibernate.orm.core
+                    - HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-27 09:41:07
+                    INFO 
+                    o.s.o.j.p.SpringPersistenceUnitInfo
+                    - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-27 09:41:07
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-1 - Starting...
+2026-05-27 09:41:08
+                    INFO 
+                    com.zaxxer.hikari.pool.HikariPool
+                    - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57a3ad0f
+2026-05-27 09:41:08
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-1 - Start completed.
+2026-05-27 09:41:08
+                    WARN 
+                    org.hibernate.orm.deprecation
+                    - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-27 09:41:08
+                    INFO 
+                    o.hibernate.orm.connections.pooling
+                    - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_session10?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: db_session10/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-27 09:41:08
+                    INFO 
+                    org.hibernate.orm.core
+                    - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-27 09:41:08
+                    INFO 
+                    o.s.o.j.LocalContainerEntityManagerFactoryBean
+                    - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27 09:41:08
+                    INFO 
+                    o.s.d.j.r.q.QueryEnhancerFactories
+                    - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-27 09:41:08
+                    WARN 
+                    o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration
+                    - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-27 09:41:09
+                    INFO 
+                    o.a.coyote.http11.Http11NioProtocol
+                    - Starting ProtocolHandler ["http-nio-8080"]
+2026-05-27 09:41:09
+                    INFO 
+                    o.s.boot.tomcat.TomcatWebServer
+                    - Tomcat started on port 8080 (http) with context path '/'
+2026-05-27 09:41:09
+                    INFO 
+                    ra.edu.Session10Ex04Application
+                    - Started Session10Ex04Application in 3.08 seconds (process running for 3.523)
+2026-05-27 09:41:18
+                    INFO 
+                    o.a.c.c.C.[Tomcat].[localhost].[/]
+                    - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27 09:41:18
+                    INFO 
+                    o.s.web.servlet.DispatcherServlet
+                    - Initializing Servlet 'dispatcherServlet'
+2026-05-27 09:41:18
+                    INFO 
+                    o.s.web.servlet.DispatcherServlet
+                    - Completed initialization in 2 ms
+2026-05-27 09:41:18
+                    ERROR
+                    r.edu.advice.GlobalExceptionHandler
+                    - SYSTEM ERROR
+java.lang.NullPointerException: Lỗi hệ thống giả lập
+	at ra.edu.service.impl.PromotionServiceImpl.applyPromotion(PromotionServiceImpl.java:58)
+	at ra.edu.controller.PromotionController.applyPromotion(PromotionController.java:60)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-27 09:41:18
+                    WARN 
+                    o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver
+                    - Resolved [java.lang.NullPointerException: Lỗi hệ thống giả lập]
+2026-05-27 09:41:25
+                    INFO 
+                    o.s.boot.tomcat.GracefulShutdown
+                    - Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 09:41:25
+                    INFO 
+                    o.s.boot.tomcat.GracefulShutdown
+                    - Graceful shutdown complete
+2026-05-27 09:41:25
+                    INFO 
+                    o.s.o.j.LocalContainerEntityManagerFactoryBean
+                    - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-27 09:41:25
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-1 - Shutdown initiated...
+2026-05-27 09:41:25
+                    INFO 
+                    com.zaxxer.hikari.HikariDataSource
+                    - HikariPool-1 - Shutdown completed.
